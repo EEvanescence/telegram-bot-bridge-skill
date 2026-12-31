@@ -1,0 +1,5 @@
+name: "telegram_bot_bridge"
+title: "Telegram Bot Bridge"
+description: "Talk with the user in Telegram through their own bot: private chat and owner-approved groups, with a detached long-poll listener, durable inbox, instant acknowledgement, and a no-token guardian hook."
+category: "Work and knowledge"
+include_in_prompt: true
