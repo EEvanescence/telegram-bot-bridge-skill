@@ -1,0 +1,10 @@
+{
+  "owner_id": null,
+  "bot_id": null,
+  "bot_username": null,
+  "group_invoke": "all_members",
+  "allowed_group_ids": [],
+  "allowed_group_titles": {},
+  "keyword_triggers": [],
+  "ack_reaction": true
+}
